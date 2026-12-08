@@ -123,6 +123,13 @@ body {
     left: calc(0.5% - 9.5px);
 }
 
+.side-thumbnail img,
+img.side-thumbnail {
+    display: block;
+    width: 100%;
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.349);
+}
+
 .side-thumbnail {
     display: block;
     width: 100%;
