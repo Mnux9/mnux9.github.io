@@ -111,9 +111,49 @@ body {
 }
 
 
+.side-thumbnails {
+    display: flex;
+    flex-direction: column;
+    width: 12%;
+    margin-top: 2%;
+    margin-left: 1%;
+    margin-right: 1%;
+    float: left;
+    position: relative;
+    left: calc(0.5% - 9.5px);
+}
+
+.side-thumbnail {
+    display: block;
+    width: 100%;
+}
+
+.side-thumbnail + .side-thumbnail {
+    margin-top: 8.333333%;
+}
+
+
 @media only screen and (max-width: 600px) {
     .center {
         width: 90%;
+    }
+
+    .side-thumbnails {
+        display: flex;
+        flex-direction: row;
+        gap: 4%;
+        width: calc(90% + 22px);
+        margin: 2% auto 0;
+        float: none;
+        position: static;
+    }
+
+    .side-thumbnail {
+        width: 48%;
+    }
+
+    .side-thumbnail + .side-thumbnail {
+        margin-top: 0;
     }
 
     .article-div {
