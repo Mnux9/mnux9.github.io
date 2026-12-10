@@ -155,18 +155,30 @@ img.side-thumbnail {
 .row {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
     gap: 10px;
 }
 
 .column {
     min-width: 0;
+    height: clamp(320px, 22vw, 440px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .column img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
 }
+
+
+
+
+
+
 
 
 
@@ -177,6 +189,20 @@ img.side-thumbnail {
 
     .row {
         grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .row + .row {
+        margin-top: 16px;
+    }
+
+    .column {
+        height: auto;
+    }
+
+    .column img {
+        width: 100%;
+        height: auto;
     }
 
     .image_md {
